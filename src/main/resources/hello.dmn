@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmn:definitions xmlns:dmn="http://www.omg.org/spec/DMN/20180521/MODEL/" xmlns="https://kiegroup.org/dmn/_0789315E-453D-48C3-B60C-2D4150ED56F8" xmlns:feel="http://www.omg.org/spec/DMN/20180521/FEEL/" xmlns:kie="http://www.drools.org/kie/dmn/1.2" xmlns:dmndi="http://www.omg.org/spec/DMN/20180521/DMNDI/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" id="_3198D00C-4541-42AE-899C-8C9AD81DE0C4" name="hello" typeLanguage="http://www.omg.org/spec/DMN/20180521/FEEL/" namespace="https://kiegroup.org/dmn/_0789315E-453D-48C3-B60C-2D4150ED56F8">
+  <dmn:extensionElements/>
+  <dmn:inputData id="_245232FC-FE37-4E49-B564-CF65E4417F65" name="name">
+    <dmn:extensionElements/>
+    <dmn:variable id="_E0642646-63C4-462E-84BA-1E17BF572727" name="name" typeRef="string"/>
+  </dmn:inputData>
+  <dmn:decision id="_BAB191CC-472C-414A-9642-50E60BAB2383" name="hello world">
+    <dmn:extensionElements/>
+    <dmn:variable id="_4FDBF558-08E5-45EC-90FA-FA214DE78496" name="hello world" typeRef="string"/>
+    <dmn:informationRequirement id="_79090D94-E78F-42E9-BF68-2161E7A44EE5">
+      <dmn:requiredInput href="#_245232FC-FE37-4E49-B564-CF65E4417F65"/>
+    </dmn:informationRequirement>
+    <dmn:decisionTable id="_E2CE2365-8F68-47B2-9913-A18A1D767DBF" hitPolicy="UNIQUE" preferredOrientation="Rule-as-Row">
+      <dmn:input id="_FAC094B2-2427-444D-93D5-B6033F8B35E6">
+        <dmn:inputExpression id="_BDDE89E8-5D56-4997-B489-B82AC24EFA9D" typeRef="string">
+          <dmn:text>name</dmn:text>
+        </dmn:inputExpression>
+      </dmn:input>
+      <dmn:output id="_65556641-9D2E-4E9D-9A5B-17652E20CFF4"/>
+      <dmn:annotation name="annotation-1"/>
+      <dmn:rule id="_D31B8D4C-AF9F-49BA-99C8-6FBFE06B322A">
+        <dmn:inputEntry id="_FC57BDBE-CC86-4896-8D01-415C5A78C90F">
+          <dmn:text>-</dmn:text>
+        </dmn:inputEntry>
+        <dmn:outputEntry id="_66DDFAA8-1EDE-4EDE-BD89-E2A6DFD90CEE">
+          <dmn:text>"Hello " + name</dmn:text>
+        </dmn:outputEntry>
+        <dmn:annotationEntry>
+          <dmn:text/>
+        </dmn:annotationEntry>
+      </dmn:rule>
+    </dmn:decisionTable>
+  </dmn:decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="_6D168CC3-F2D3-477C-8DD4-174AFFB432E3" name="DRG">
+      <di:extension>
+        <kie:ComponentsWidthsExtension>
+          <kie:ComponentWidths dmnElementRef="_E2CE2365-8F68-47B2-9913-A18A1D767DBF">
+            <kie:width>50</kie:width>
+            <kie:width>100</kie:width>
+            <kie:width>100</kie:width>
+            <kie:width>100</kie:width>
+          </kie:ComponentWidths>
+        </kie:ComponentsWidthsExtension>
+      </di:extension>
+      <dmndi:DMNShape id="dmnshape-drg-_245232FC-FE37-4E49-B564-CF65E4417F65" dmnElementRef="_245232FC-FE37-4E49-B564-CF65E4417F65" isCollapsed="false">
+        <dmndi:DMNStyle>
+          <dmndi:FillColor red="255" green="255" blue="255"/>
+          <dmndi:StrokeColor red="0" green="0" blue="0"/>
+          <dmndi:FontColor red="0" green="0" blue="0"/>
+        </dmndi:DMNStyle>
+        <dc:Bounds x="416" y="285" width="100" height="50"/>
+        <dmndi:DMNLabel/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="dmnshape-drg-_BAB191CC-472C-414A-9642-50E60BAB2383" dmnElementRef="_BAB191CC-472C-414A-9642-50E60BAB2383" isCollapsed="false">
+        <dmndi:DMNStyle>
+          <dmndi:FillColor red="255" green="255" blue="255"/>
+          <dmndi:StrokeColor red="0" green="0" blue="0"/>
+          <dmndi:FontColor red="0" green="0" blue="0"/>
+        </dmndi:DMNStyle>
+        <dc:Bounds x="416" y="155" width="100" height="50"/>
+        <dmndi:DMNLabel/>
+      </dmndi:DMNShape>
+      <dmndi:DMNEdge id="dmnedge-drg-_79090D94-E78F-42E9-BF68-2161E7A44EE5-AUTO-SOURCE-AUTO-TARGET" dmnElementRef="_79090D94-E78F-42E9-BF68-2161E7A44EE5">
+        <di:waypoint x="466" y="285"/>
+        <di:waypoint x="466" y="205"/>
+      </dmndi:DMNEdge>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</dmn:definitions>
